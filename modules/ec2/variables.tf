@@ -1,10 +1,55 @@
+
+variable "project_name" {
+  type    = string
+  default = "terraform"
+}
+
+variable "environment" {
+  type    = string
+  default = "dev"
+}
+
+variable "instance_name" {
+  type    = string
+  default = "server"
+}
+
 variable "instance_type" {
-  default = "m7i-flex.large"
+  type    = string
+  default = "t3.micro"
 }
-variable "iam_instance_profile" {
-  description = "IAM instance profile attached to EC2"
+
+variable "ami_id" {
+  type = string
+}
+
+variable "subnet_id" {
+  type = string
+}
+
+variable "security_group_id" {
+  type = string
+}
+
+variable "key_name" {
+  description = "Optional EC2 key pair"
   type        = string
+  default     = null
 }
-variable "ami_id" {}
-variable "subnet_id" {}
-variable "security_group_id" {}
+
+variable "iam_instance_profile" {
+  description = "IAM instance profile"
+  type        = string
+  default     = null
+}
+
+variable "volume_size" {
+  description = "Root EBS volume size in GB"
+  type        = number
+  default     = 20
+}
+
+variable "assign_public_ip" {
+  type    = bool
+  default = false
+}

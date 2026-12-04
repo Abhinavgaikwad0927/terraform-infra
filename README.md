@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Terraform AWS Infrastructure Automation using Jenkins CI/CD
 
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-623CE4?logo=terraform&logoColor=white)
@@ -312,3 +313,7 @@ GitHub: https://github.com/Abhinavgaikwad0927
 ---
 
 ⭐ If you found this project useful, consider giving it a Star.
+=======
+# terraform-infra
+Terraform infrastructure project with reusable modules 
+>>>>>>> 98d685e4a43bd94b486cefeddad5e2623a687e05
